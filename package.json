@@ -1,0 +1,9 @@
+{
+  "name": "mythicworld-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": { "start": "node src/bot.js", "deploy": "node src/deploy.js", "test": "node --test" },
+  "dependencies": { "discord.js": "^14.19.3", "dotenv": "^16.5.0", "minecraft-server-util": "5.4.4" }
+}
